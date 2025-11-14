@@ -7,7 +7,7 @@ Interval ear training develops the ability to recognise the distance between two
 ## Resources for Beginners
 - **[RhythmDictation – Interval Workout](https://rhythmdictation.com/interval)** – interactive exercise that lets you choose specific intervals (minor 2nd through octave), listen melodically or harmonically, and track accuracy.
 - **[SessionTown – Interval Ear Trainer](https://www.sessiontown.com/en/music-games-apps/online-ear-training-ascending-intervals)** – web‑based trainer with four games that teach the distance between two notes through practice.
-- **[Tone Gym – Two Tones (Major/Minor)](https://www.tonegym.co/exercises?ex=tone-in-intervals)** – short games focused on recognising simple major and minor seconds/thirds; recommended for novices.
+- **[Tone Gym – Two Tones (Major/Minor)](https://www.tonegym.co/tool/item?id=interval-memorizer)** – short games focused on recognising simple major and minor seconds/thirds; recommended for novices.
 - **[TonedEar Intervals Quiz](https://tonedear.com/ear-training/intervals)** – plays two notes and lets you identify the interval; users can practice daily and customise ascending/descending/harmonic options.
 - **[Good‑Ear](https://www.good-ear.com/) –** free, easy‑to‑use website with interval training exercises.
 
